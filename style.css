@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+header {
+    background: #000;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header a {
+    color: red;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.banner {
+    padding: 80px;
+    text-align: center;
+    background: #222;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+}
